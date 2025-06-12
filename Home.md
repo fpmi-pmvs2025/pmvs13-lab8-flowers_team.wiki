@@ -8,5 +8,5 @@
 - [База данных](https://github.com/fpmi-pmvs2025/pmvs13-lab8-flowers_team/wiki/%D0%91%D0%B0%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
 
 ## Сайт проекта (GitHub Pages)
-[Открыть презентацию проекта](https://fpmi-pmvs2025.github.io/pmvs13-lab8-flowers_team/presentation/presentation_flowers_team.pdf)
+[Открыть презентацию проекта](https://fpmi-pmvs2025.github.io/pmvs13-lab8-flowers_team/)
 
